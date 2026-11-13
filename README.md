@@ -21,17 +21,22 @@ I care about legible code, honest interfaces and tools that do one thing well.
 
 <h3 align="center">Selected work</h3>
 
-<div align="center">
-  <a href="https://github.com/HeyRenan/showreel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeyRenan&repo=showreel&bg_color=00000000&title_color=c2703d&text_color=8b949e&icon_color=c2703d&hide_border=true" alt="showreel"></a>
-  <a href="https://github.com/HeyRenan/templeforge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeyRenan&repo=templeforge&bg_color=00000000&title_color=c2703d&text_color=8b949e&icon_color=c2703d&hide_border=true" alt="templeforge"></a>
-</div>
+<p align="center">
+<a href="https://github.com/HeyRenan/showreel"><b>showreel</b></a><br>
+<sub>Visual docs for Claude Code: annotated screenshots, feature demos and walkthrough recordings, one command each.</sub>
+</p>
+
+<p align="center">
+<a href="https://github.com/HeyRenan/templeforge"><b>templeforge</b></a><br>
+<sub>Merge and pull requests from templates: branch, commit, validated description and open, in one command.</sub>
+</p>
 
 <br>
 
 <h3 align="center">Toolbox</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,html,sass,mysql,aws,linux,git,gitlab,bitbucket&theme=dark&perline=14" alt="Toolbox">
+<img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,html,sass,mysql,aws,linux,git,gitlab,bitbucket&theme=dark&perline=14" alt="Toolbox">
 </p>
 
 <br>
@@ -39,14 +44,12 @@ I care about legible code, honest interfaces and tools that do one thing well.
 <h3 align="center">Lately</h3>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HeyRenan&show_icons=true&bg_color=00000000&title_color=c2703d&text_color=8b949e&icon_color=c2703d&hide_border=true&hide_rank=true&custom_title=Numbers" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeyRenan&layout=compact&langs_count=6&custom_title=Languages&bg_color=00000000&title_color=c2703d&text_color=8b949e&hide_border=true" alt="Top languages">
+<img src="https://streak-stats.demolab.com?user=HeyRenan&hide_border=true&background=00000000&ring=C2703D&fire=C2703D&currStreakNum=C2703D&sideNums=C2703D&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Contribution streak">
 </div>
-
 
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/renancordeirosanto/"><sub>linkedin</sub></a>
-  <sub>&nbsp;·&nbsp; paraibuna, brazil</sub>
+<a href="https://www.linkedin.com/in/renancordeirosanto/"><sub>linkedin</sub></a>
+<sub>&nbsp;·&nbsp; paraibuna, brazil</sub>
 </p>
